@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Job Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="bg-animation"></div>
+
+<div class="container">
+    <h1 class="title">AI Job Recommendation System</h1>
+
+    <form method="POST" class="form-box">
+        <input type="text" name="skills" placeholder="Enter your skills..." required>
+        <button type="submit">Recommend</button>
+    </form>
+
+    {% if jobs %}
+    <div class="cards">
+        {% for job in jobs %}
+        <div class="card tilt">
+            <h3>{{ job.title }}</h3>
+            <p>Match Score: {{ "%.2f"|format(job.score) }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

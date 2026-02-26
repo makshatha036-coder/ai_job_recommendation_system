@@ -1,0 +1,6 @@
+job_id,title,skills,description
+1,Python Developer,python django flask sql,Backend developer with Python
+2,Data Analyst,python pandas sql excel,Analyze business data
+3,Web Developer,html css javascript react nodejs,Build web applications
+4,AI Engineer,python machine learning deep learning,Build AI models
+5,Backend Developer,nodejs mongodb api,Build REST APIs

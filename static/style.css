@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    background: #0f0c29;
+    color: white;
+}
+
+/* Animated Gradient Background */
+.bg-animation {
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, #1f1c2c, #928dab, #00c6ff);
+    animation: moveBG 10s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveBG {
+    0% { transform: translate(-25%, -25%) rotate(0deg); }
+    100% { transform: translate(-25%, -25%) rotate(360deg); }
+}
+
+.container {
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* Glowing Title */
+.title {
+    font-size: 42px;
+    text-shadow: 0 0 15px cyan, 0 0 30px blue;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Form */
+.form-box {
+    margin-top: 30px;
+}
+
+input {
+    padding: 12px;
+    width: 280px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 20px cyan;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    margin-left: 10px;
+    background: cyan;
+    cursor: pointer;
+    transition: 0.4s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* Cards */
+.cards {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    transform-style: preserve-3d;
+    transition: transform 0.2s ease;
+}
